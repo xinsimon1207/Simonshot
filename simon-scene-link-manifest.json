@@ -1,17 +1,8 @@
+
 {
   "id": "simon-scene-link",
   "name": "Simon SceneLink",
   "version": "0.2.0",
-  "description": "聊天内参考图生图桥接插件：读取近期剧情，尝试附带已保存参考图，并将结果回传当前会话。实验性版本，需宿主支持对应聊天事件与回传接口。",
-  "author": "欣鱼",
-  "entry": "https://raw.githubusercontent.com/xinsimon1207/Simonshot/main/simon-scene-link.js",
-  "hash": "",
-  "permissions": [
-    "character:read",
-    "memory:read",
-    "ai:chat",
-    "ai:image",
-    "storage",
-    "ui"
-  ]
+  "description": "Simon chat image generation with reference images",
+  "entry": "https://raw.githubusercontent.com/xinsimon1207/Simonshot/main/simon-scene-link.js"
 }
