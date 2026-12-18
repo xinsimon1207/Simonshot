@@ -1,15 +1,14 @@
 {
   "id": "simon-scene-link",
-  "name": "Simon SceneLink（聊天生图实验版）",
-  "version": "0.1.0",
-  "description": "实验版：独立插件 ID 与 SceneLink 生图测试 App。用于验证宿主的角色上下文、参考图和 GPT-image-2 生图能力；当前尚未实现聊天消息监听及将生成图片回传聊天记录，需宿主提供并确认对应聊天扩展 API。",
+  "name": "Simon SceneLink",
+  "version": "0.2.0",
+  "description": "聊天内参考图生图桥接插件：读取近期剧情，尝试附带已保存参考图，并将结果回传当前会话。实验性版本，需宿主支持对应聊天事件与回传接口。",
   "author": "欣鱼",
   "entry": "https://raw.githubusercontent.com/xinsimon1207/Simonshot/main/simon-scene-link.js",
   "hash": "",
   "permissions": [
     "character:read",
     "memory:read",
-    "memory:write",
     "ai:chat",
     "ai:image",
     "storage",
